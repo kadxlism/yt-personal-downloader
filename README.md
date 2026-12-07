@@ -16,7 +16,7 @@ Aplikasi terminal interaktif berbasis Windows PowerShell untuk mengunduh video Y
 - **Deteksi Clipboard Otomatis**: Jika 1 link YouTube ada di clipboard, cukup tekan `Enter` untuk Single Video; jika banyak link ada di clipboard, tekan `Enter` untuk langsung masuk Mode Batch.
 - **Folder Simpan Fleksibel**: Default ke `Downloads\YTDownloader`, bisa diubah kapan saja via dialog Windows atau path manual (`[F]`).
 
-## Cara Instalasi (Untuk Teman)
+## Cara Instalasi 
 
 ### Opsi 1: Kirim Folder Ringan (Online Install)
 1. Kirim seluruh folder ini (tanpa `bin\`) ke PC teman (via ZIP / flashdisk).
